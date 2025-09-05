@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design </title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html">
+                <img src="../images/logo.png" alt="Logo">
+>
+            </a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+
+        </nav>
+        <h1>Our Certificates & online programs for 2025</h1>
+    </section>
+    <!------------blog page content-------->
+    <section class="blog-content">
+         <div class="row">
+            <div class="blog-left">
+                <img src="../images/certificate.jpg">
+                <h4>Our Certificates & online programs for 2025</h4>
+                <p>
+                    Cambridge University offers a variety of certificates, including those related to English
+                    language proficiency and teaching qualifications. The Cambridge English Qualifications are
+                    widely recognized by institutions and employers worldwide, providing evidence of English
+                    language ability. Additionally, Cambridge Assessment International Education offers
+                    qualifications like the International General Certificate of Secondary Education (IGCSE) 
+                    and A-Levels, which are recognized for university entrance.
+                </p>
+                <br>
+                <p>
+                    CELTA (Certificate in Teaching English to Speakers of Other Languages): A globally recognized 
+                    qualification for teaching English as a foreign language, focusing on practical teaching skills 
+                    and experience.
+                </p>
+                <br>
+                <p>
+                    Cambridge English Qualifications are known and recognised by schools, universities, and private
+                    and public sector employers all over the English-speaking world. Success in a Cambridge English
+                    Qualification provides you with an internationally recognised certificate showing the level you
+                    have attained in English.
+                </p>
+                <br>
+                <p>
+                    Build a strong educational foundation with associate degree programs from Cambridge College that
+                    are accessible, student-centered and life-changing. Choose from associate degrees in Accounting,
+                    Business Administration, Healthcare Administration or Interdisciplinary Studies.
+                </p>
+                <div class="comment-box">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                        <input type="email" placeholder="Enter Email">
+                        <textarea rows="5" placeholder="Your comment">
+                    </textarea>
+                    <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                    </form>
+                </div>
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+            <div>
+                <span>Business Analytics</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Data Science</span>
+                <span>28</span>
+            </div>
+            <div>
+                <span>Machine Learning</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Computer Science</span>
+                <span>34</span>
+            </div>
+            <div>
+                <span>AutoCAD</span>
+                <span>42</span>
+            </div>
+            <div>
+                <span>Journalism</span>
+                <span>22</span>
+            </div>
+            <div>
+                <span>Commerce</span>
+                <span>30</span>
+            </div>
+        </div>
+
+    </section>
+   
+    
+   
+
+<!-------Footer----->
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>This section provides information on how to get in touch with the University for support or inquiries.</p>
+    <div class="icons">
+                <i class="fa fa-facebook"></i>
+                <i class="fa fa-twitter"></i>
+                <i class="fa fa-instagram"></i>
+                <i class="fa fa-linkedin"></i>
+     </div>
+     <p>Made with <i class="fa fa-heart-o"></i>by user</p>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+    <!------javaScript for Toggle Menue----->
+    <script>
+        var navLinks = document.getElementById("navlinks");
+        function showMenu(){
+            navLinks.style.right ="0";
+        }
+        function hideMenu(){
+            navLinks.style.right ="-200px";
+        }
+        
+    </script>
+
+
+
+
+
+
+</body>
+</html>
